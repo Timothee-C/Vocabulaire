@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+		<title>Vocabulaire - Aide</title>
+		<link rel="icon" href="vocicone_princ.ico">
+		<meta charset="utf-8">
+	</head>
+	
+	<body>
+		<style>
+		h3 {
+			margin-left: 50px;
+		}
+		li {
+			width: 70%;
+		}
+		</style>
+		
+		<h1>Vocabulaire - Aide</h1>
+		<hr>
+		<h2 id="sommaire">SOMMAIRE</h2>
+		<ol>
+			<li><a href="#1">La barre de menu</a></li>
+				<ol type=a><li><a href="#1a">le menu Fichier</a></li>
+				<li><a href="#1b">le menu Édition</a></li>
+				<li><a href="#1c">le menu Tester</a></li>
+				<li><a href="#1d">le menu Affichage</a></li>
+				<li><a href="#1e">le menu Aide</a></li></ol>
+			<br>
+			<li><a href="#2">L'interface d'édition</a></li>
+				<ol type=a><li><a href="#2a">les fichiers ouverts</a></li>
+				<li><a href="#2b">rédaction d'une fiche de vocabulaire</a></li>
+				<li><a href="#2c">conformité de la rédaction</a></li></ol>
+			<br>
+			<li><a href="#3">Se tester</a></li>
+				<ol type=a><li><a href="#3a">options du test</a></li>
+				<li><a href="#3b">l'interface du test</a></li>
+				<li><a href="#3c">les résultats</a></li></ol>
+			<br>
+			<li><a href="#4">Les paramètres</a></li>
+				<ol type=a><li><a href="#4a">paramètres de personnalisation</a></li>
+				<li><a href="#4b">gérer les caractères spéciaux</a></li>
+				<li><a href="#4c">stockage de données</a></li></ol>
+		</ol>
+		<hr>
+		<h2 id="1">1. LA BARRE DE MENU</h2>
+		<p>
+La barre de menu regroupe toutes les actions principales du logiciel. Elle se divise en 5 onglets regroupant différentes actions.<br>
+Pour certaines actions, un raccourci clavier est disponible. Dans ce cas, il est précisé à droite du choix dans le logiciel, et entre parenthèses dans ce guide.
+		</p>
+		<h3 id="1a">a. le menu Fichier</h3>
+		<ul>
+<li>Nouveau (Ctrl+N) :<br>
+	Crée un nouveau fichier vierge.
+	Au moment de l'enregistrer, il vous faudra lui choisir un emplacement dans votre PC.</li>
+<br>
+<li>Ouvrir (Ctrl+O) :<br>
+	Ouvre un fichier sur votre ordinateur.
+	Seuls les fichiers de liste de vocabulaire sont acceptés (.fvoc).
+	Les fichiers ouverts sont ajoutés à la liste des fichiers récents pour les retrouver plus rapidement lors d'une prochaine session.</li>
+<br>
+<li>Récents :<br>
+	Une liste des derniers fichiers ouverts dans l'ordre chronologique.
+	Sélectionnez-en un pour l'ouvrir rapidement.</li>
+<br>
+<li>Enregistrer (Ctrl+S) :<br>
+	Enregistre les modifications apportées à votre fichier à son emplacement actuel.
+	Si le fichier ne possède pas d'emplacement (ex. nouveau fichier), exécute enregistrer sous à la place.</li>
+<br>
+<li>Enregistrer sous (Ctrl+Maj+S) :<br>
+	Enregistre une copie de votre fichier à l'emplacement de votre choix.</li>
+<br>
+<li>Fermer (Ctrl+W) :<br>
+	Ferme le fichier actuellement ouvert dans l'éditeur.
+	Si votre fichier contient des modifications non enregistrées, une fenêtre de dialogue vous demandera de confirmer l'action.</li>
+<br>
+<li>Quitter (Alt+F4) :<br>
+	Ferme tous les fichiers ouverts dans l'éditeur et quitte le logiciel.</li>
+		</ul>
+		<h3 id="1b">b. le menu Édition</h3>
+		<ul>
+<li>Annuler (Ctrl+Z) :<br>
+	Annule la dernière entrée dans la zone de texte sélectionnée.
+	<br><em>! Ne fonctionne que dans les deux zones de texte multilignes de l'éditeur.
+	<br>! L'historique d'annulation est propre à chaque zone de texte.
+	<br>! Changer de fichier dans l'éditeur supprime l'historique d'annulation.</em></li>
+<br>
+<li>Rétablir (Ctrl+Y) :<br>
+	Rétablit les actions annulées.
+	<br><em>! Voir ci-dessus</em></li>
+<br>
+<li>Copier (Ctrl+C) :<br>
+	Copie le texte sélectionné dans le presse-papiers.</li>
+<br>
+<li>Coller (Ctrl+V) :<br>
+	Colle le contenu du presse-papiers.</li>
+<br>
+<li>Couper (Ctrl+X) :<br>
+	Copie le texte sélectionné dans le presse-papiers et supprime la sélection.</li>
+<br>
+<li>Inverser les colonnes :<br>
+	Inverse le contenu des deux colonnes dans l'éditeur.</li>
+<br>
+<li>Caractères spéciaux (Alt+ __ ) :<br>
+	Raccourcis vers des caractères spéciaux personnalisables, afin de simplifier la rédaction dans des langues étrangères.
+	La liste des caractères disponibles est personnalisable via les paramètres (voir <a href="#4b">section 4.b.</a>).
+	Les 10 premiers caractères de la liste sont accessibles via un raccourci clavier (Alt+ numéro du caractère).</li>
+		</ul>
+		<h3 id="1c">c. le menu Tester</h3>
+		<p>
+Les trois options de ce menu permettent le lancement d'un test d'entraînement sur une fiche de vocabulaire.
+Ils ne sont utilisables que lorsqu'une fiche de vocabulaire est présente dans l'éditeur.
+Pour en savoir plus sur le déroulement d'un test, voir la <a href="#3">section 3.</a>
+		</p>
+		<ul>
+<li>Test dans l'ordre (F5) :<br>
+	Lance un test avec les options par défaut.</li>
+<br>
+<li>Test au hasard :<br>
+	Lance un test avec la liste mélangée au hasard.</li>
+<br>
+<li>Test personnalisé :<br>
+	Permet de régler les options du test pour vous tester comme vous le souhaitez.
+	Voir <a href="#3a">section 3.a.</a> pour plus de détails sur les options disponibles.</li>
+		</ul>
+		<h3 id="1d">d. le menu Affichage</h3>
+		<ul>
+<li>Plein écran (F11) :<br>
+	Passe l'affichage en mode plein écran.</li>
+<br>
+<li>Fenêtre (Échap) :<br>
+	Quitte le mode plein écran.</li>
+<br>
+<li>Agrandir la barre latérale :<br>
+	Élargit la barre latérale (zone à gauche de la fenêtre comprenant les différents fichiers ouverts ainsi que les boutons "Menu" et "Paramètres".
+	La largeur de la barre latérale est sauvegardée et ne change pas lors de la fermeture de la fenêtre.</li>
+<br>
+<li>Réduire la barre latérale :<br>
+	Réduit la largeur de la barre latérale.</li>
+<br>
+<li>Modifier l'interligne :<br>
+	Ouvre une fenêtre de dialogue permettant de définir la valeur pour l'espacement interligne dans l'éditeur.
+	Peut aussi se faire via les paramètres (voir <a href="#4a">section 4.a.</a>).</li>
+		</ul>
+		<h3 id="1e">e. le menu Aide</h3>
+		<ul>
+<li>Aide (F1) :<br>
+	Ouvre le présent guide d'aide du logiciel.</li>
+<br>
+<li>À propos :<br>
+	Ouvre la page web du repository GitHub dans votre navigateur.
+	<br><a href="https://github.com/Timothee-C/Vocabulaire">https://github.com/Timothee-C/Vocabulaire</a></li>
+<br>
+<li>Versions et mises à jour :<br>
+	Ouvre la page web des releases du logiciel dans votre navigateur.
+	<br><a href="https://github.com/Timothee-C/Vocabulaire/releases">https://github.com/Timothee-C/Vocabulaire/releases</a></li>
+<br>
+<li>Voir la dernière version :<br>
+	Ouvre la page web de la dernière release du logiciel dans votre navigateur.
+	<br><a href="https://github.com/Timothee-C/Vocabulaire/releases/latest">https://github.com/Timothee-C/Vocabulaire/releases/latest</a></li>
+<br>
+<li>Paramètres :<br>
+	Accès aux paramètres du logiciel.
+	Les paramètres sont aussi accessibles via le bouton en bas à gauche.</li>
+		</ul>
+		<hr>
+		<h2 id="2">2. L'INTERFACE D'ÉDITION</h2>
+		<h3 id="2a">a. les fichiers ouverts</h3>
+		<p>
+Tous les fichiers ouverts s'ajoutent à la liste des fichiers ouverts dans la barre latérale.
+Vous pouvez changer de fichier à éditer en cliquant sur le nom du fichier voulu.
+Si un fichier est actuellement dans l'éditeur, son nom sera coloré dans la barre latérale.
+<br><em>! Si plus de fichiers sont ouverts que ce que ne le permet la place disponible à l'écran,
+les derniers fichiers peuvent être cachés de la barre latérale.</em>
+		</p>
+		<h3 id="2b">b. rédaction d'une fiche de vocabulaire</h3>
+		<p>
+La zone d'édition se compose de quatre zones de texte, disposées en carré.<br>
+Les deux petites zones du haut correspondent aux titres de vos colonnes.
+Vous pouvez les utiliser, par exemple, pour indiquer la langue du vocabulaire correspondant.
+Ces zones ne peuvent contenir qu'une seule ligne de texte.<br>
+Les deux grandes zones du bas sont les zones où écrire les mots de vocabulaire.
+On écrit un mot (ou plusieurs, par ex. pour une expression) par ligne, de telle manière que deux mots correspondants se trouvent toujours sur la même ligne.
+Vous pouvez laisser des lignes vides qui ne seront pas prises en compte lors des tests.
+Ces zones peuvent contenir autant de texte que vous le souhaitez.
+Elles disposent aussi d'un historique d'annulation qui vous permet d'annuler/rétablir les modifications.
+		</p>
+		<h3 id="2c">c. conformité de la rédaction</h3>
+		<p>
+La rédaction des fiches de vocabulaire doit suivre quelques règles :<br><ul>
+<li>Pour pouvoir être enregistrée, une fiche ne doit pas contenir trois fois d'affilée le caractère Paragraphe (§).
+Ceci est dû au fait que ce caractère est utilisé par le logiciel pour enregistrer les données.</li><br>
+<li>Avant de pouvoir lancer un test, la fiche doit respecter les règles suivantes :<ul>
+<li>Contenir au moins une ligne de vocabulaire valide</li>
+<li>Les deux colonnes doivent contenir autant de mots</li>
+<li>Chaque ligne doit être complète (pas de mot ne correspondant à rien)</li></ul></ul>
+		</p>
+		<hr>
+		<h2 id="3">3. SE TESTER</h2>
+		<p>
+Ce logiciel vous permet de vous tester sur les listes que vous ou d'autres ont créé pour apprendre rapidement et efficacement.
+Cette section explique comment se tester facilement et de manière personnalisée sur ses connaissances.<br>
+<em>! Avant de lancer un test, vérifiez que votre liste est bien rédigée pour que le logiciel puisse l'utiliser.
+Si ce n'est pas le cas, une fenêtre de dialogue vous le fera savoir au moment de lancer le test.
+Voir la <a href="#2c">section 2.c.</a> pour plus de détails.</em>
+		</p>
+		<h3 id="3a">a. options du test</h3>
+		<p>
+Pour personnaliser vos tests afin de vous entrainer comme vous le voulez, différentes options sont à votre disposition.
+Le menu d'options est accessible via l'option "Test personnalisé" du menu "Tester".
+
+Voici la liste des options disponibles :<br><ul>
+<li>Sens : choisissez dans quel sens vous voulez être interrogé.
+Un menu déroulant vous permet de choisir entre deux options sous la forme "[question] vers [réponse]".</li><br>
+<li>Ordre : choisissez dans quel ordre les questions sont posées.
+Les choix possibles sont "Dans l'ordre" (de la liste), "Dans l'ordre inversé" et "Aléatoire" (les questions sont posées au hasard).</li><br>
+<li>Liste : cette option vous permet de vous tester sur la totalité de la liste ("En entier") ou juste sur une partie ("Personnalisé").
+Si vous sélectionnez cette option, seuls les mots compris entre l'intervalle "de" [mot] "à" [mot].
+Cliquez sur un des mots pour en choisir un nouveau. Cette action est indisponible vous sélectionnez "En entier".</li><br>
+<li>Test infini : Si vous cochez cette option, le test sera infini (jusqu'à ce que vous y mettiez fin).
+Lorsque vous arrivez au bout de la liste, elle est simplement reprise depuis le début (avec un ordre différent si l'option ordre aléatoire est sélectionnée).</li></ul>
+Quand vous avez sélectionné les bonnes options, cliquez sur "Ok" pour lancer le test.
+		</p>
+		<h3 id="3b">b. l'interface du test</h3>
+		<p>
+Lorsque vous lancez un test de vocabulaire, le logiciel découpe votre liste pour vous interroger sur chaque ligne.<br>
+La question (le mot ou groupe de mots à traduire) se situe en haut. En dessous, une zone de texte vous permet de rentrer votre réponse.
+Juste en dessous de la zone de réponse se trouve le bouton "Ok". Cliquez dessus pour valider vos réponses.
+Si la réponse est correcte, vous passez directement à la prochaine question. Sinon, la correction s'affiche.
+Cliquez sur le bouton "Suivant" pour continuer. La touche entrée a le même effet qu'un clic sur le bouton "Ok" ou "Suivant".<br>
+<em>! Attention aux fautes de frappe</em><br>
+En haut à droite de l'interface de test, vous pouvez retrouver le nom de votre fiche de vocabulaire.<br>
+Tout en bas de la fenêtre, une barre de progression vous indique votre progression jusqu'à la fin du test pour un test normal,
+ou bien votre pourcentage de bonnes réponses pour un test infini.
+		</p>
+		<h3 id="3c">c. les résultats</h3>
+		<p>
+Lorsque vous arrivez au bout de la liste, la page des résultats s'affiche (sauf dans le cas d'un test infini où les questions reprennent depuis le début).
+Un commentaire est affiché à l'écran, suivit de votre nombre de bonnes réponses, puis de votre pourcentage de bonnes réponses.<br><br>
+<em>ASTUCE : les commentaires sont personnalisables en modifiant le contenu du fichier "commentaires.dat" situé dans "%LOCALAPPDATA%\app_vocabulaire\".<br>
+Pour en apprendre plus sur le stockage des fichiers sur votre ordinateur, voir la <a href="#4c">section 4.c.</a></em>
+		</p>
+		<hr>
+		<h2 id="4">4. LES PARAMÈTRES</h2>
+		<p>
+Pour accéder aux paramètres, cliquez sur le bouton en bas à gauche de la fenêtre ou bien passez par Aide > Paramètres...
+		</p>
+		<h3 id="4a">a. paramètres de personnalisation</h3>
+		<p>
+Les paramètres de personnalisations vous permettent de modifier l'apparence du logiciel pour qu'il corresponde à vos préférences.
+Voici une liste des paramètres disponibles :<ul>
+<li>Thème : Un menu déroulant vous permet de choisir entre le thème clair (blanc) ou le thème sombre (noir).</li><br>
+<li>Couleur d'accentuation : Cliquez sur le bouton coloré pour choisir une nouvelle couleur, puis cliquez sur OK pour valider.
+La couleur d'accentuation se trouve sur le fond de la barre de menu, celui du bloc de boutons "Menu" et "Paramètres en bas à gauche,
+sur le texte sélectionné et sur d'autre endroits pour ajouter de la couleur à l'interface.</li><br>
+<li>Police du texte : Cliquez sur le nom de la police actuelle pour en choisir une nouvelle. Utilisez la molette de la souris pour faire défiler les choix.</li><br>
+<li>Taille de la police : Utilisez les flèches pour choisir la taille de la police.</li><br>
+<li>Taille de l'interligne : Utilisez les flèches pour modifier la valeur de l'interligne dans les zones d'édition.</li></ul>
+<em>! Les changements ne sont ni appliqués ni enregistrés tant que vous n'avez pas cliqué sur le bouton "Enregistrer" en bas de la fenêtre.</em>
+		</p>
+		<h3 id="4b">b. gérer les caractères spéciaux</h3>
+		<p>
+Pour accéder rapidement aux caractères qui ne sont pas sur votre clavier, ajoutez les dans la liste de caractères spéciaux du logiciel.
+Ils seront ensuite disponibles via le menu Édition > Caractères spéciaux (voir <a href="#1b">section 1.b.</a>) et des raccourcis clavier.<br>
+Les options suivantes sont disponibles à droite de la liste de caractères :<ul>
+<li>Ajouter : Permet d'ajouter de nouveaux caractères dans la liste.</li><br>
+<li>Supprimer : Supprime de la liste le caractère sélectionné.</li><br>
+<li>Déplacer > : Permet de déplacer vers le haut ou le bas les éléments de la liste. Cliquez sur < Retour pour revenir aux choix d'origine.</li></ul>
+<em>! Contrairement aux paramètres de personnalisation, les changements effectués sur la liste de caractères sont toujours enregistrés automatiquement.</em>
+		</p>
+		<h3 id="4c">c. stockage de données</h3>
+		<p>
+Ce logiciel stocke des fichiers sur votre ordinateur dans le dossier "app_vocabulaire" situé dans LOCALAPPDATA.
+Ce dossier est créé la première fois que vous utilisez le logiciel, ou bien recréé s'il a été supprimé.
+Il peut aussi être réinitialisé s'il est incomplet ou s'il a été modifié et est illisible.<br>
+Ce dossier contient quatre petits fichiers nommés "caracteres.dat", "commentaires.dat", "parametres.dat" et "recents.dat".
+Ces fichiers servent à stocker des informations comme les paramètres ou les fichiers récemment ouverts.<br>
+<em>! La suppression ou modification illisible pour le logiciel d'un seul fichier entraîne la réinitialisation du dossier complet.</em><br><br>
+La section "Stockage des données" des paramètres permet de supprimer ou de réinitialiser ce dossier.
+Effacer les données aura pour effet de supprimer le dossier "app_vocabulaire" et son contenu, puis de vous faire quitter le logiciel.
+Si vous redémarrez le logiciel, un nouveau dossier sera créé.
+Réinitialisez les données aura pour effet de réinitialiser tous les paramètres de personnalisation, les caractères spéciaux et la liste de fichiers récents sans vous faire quitter le logiciel.<br><br>
+<em>! Supprimer ou modifier un fichier de données durant l'utilisation du logiciel peut produire une erreur.
+Dans ce cas, le logiciel peut se fermer sans prévenir, risquant de vous faire perdre les modifications non enregistrées.</em>
+		</p>
+	</body>
+</html>
