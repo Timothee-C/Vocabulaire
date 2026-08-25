@@ -16,7 +16,7 @@ windll.shcore.SetProcessDpiAwareness(1)
 LOCALAPPDATA = os.getenv('LOCALAPPDATA')
 
 # version
-VERSION = 0.3
+VERSION = 1.0
 
 # importation des ressources
 try:
